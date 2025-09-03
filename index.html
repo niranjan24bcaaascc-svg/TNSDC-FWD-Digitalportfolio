@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Niranjan | Portfolio</title>
+
+  <style>
+
+    /* Reset */
+
+    * {
+
+      margin: 0;
+
+      padding: 0;
+
+      box-sizing: border-box;
+
+    }
+
+    body {
+
+      font-family: 'Arial', sans-serif;
+
+      line-height: 1.6;
+
+      color: #333;
+
+      background: #f4f4f4;
+
+    }
+
+    /* Navbar */
+
+    .navbar {
+
+      display: flex;
+
+      justify-content: space-between;
+
+      align-items: center;
+
+      background: #222;
+
+      padding: 1rem 2rem;
+
+      position: sticky;
+
+      top: 0;
+
+      z-index: 1000;
+
+    }
+
+    .navbar .logo {
+
+      color: #fff;
+
+    }
+
+    .nav-links {
+
+      list-style: none;
+
+      display: flex;
+
+      gap: 1rem;
+
+    }
+
+    .nav-links a {
+
+      color: #fff;
+
+      text-decoration: none;
+
+      transition: 0.3s;
+
+    }
+
+    .nav-links a:hover {
+
+      color: #ff9800;
+
+    }
+
+    /* Hero */
+
+    .hero {
+
+      height: 100vh;
+
+      background: linear-gradient(to right, #6a11cb, #2575fc);
+
+      color: white;
+
+      display: flex;
+
+      justify-content: center;
+
+      align-items: center;
+
+      text-align: center;
+
+      padding: 0 1rem;
+
+    }
+
+    .hero h1 span {
+
+      color: #ffeb3b;
+
+    }
+
+    .btn {
+
+      display: inline-block;
+
+      margin-top: 1rem;
+
+      padding: 0.7rem 1.5rem;
+
+      background: #ff9800;
+
+      color: white;
+
+      text-decoration: none;
+
+      border-radius: 5px;
+
+      transition: 0.3s;
+
+    }
+
+    .btn:hover {
+
+      background: #e68900;
+
+    }
+
+    /* About */
+
+    .about, .projects, .contact {
+
+      padding: 4rem 2rem;
+
+      text-align: center;
+
+    }
+
+    .about p {
+
+      max-width: 600px;
+
+      margin: auto;
+
+    }
+
+    .skills {
+
+      margin-top: 1rem;
+
+      list-style: none;
+
+    }
+
+    .skills li {
+
+      display: inline-block;
+
+      background: #2575fc;
+
+      color: white;
+
+      padding: 0.5rem 1rem;
+
+      border-radius: 20px;
+
+      margin: 0.3rem;
+
+    }
+
+    /* Projects */
+
+    .project-grid {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+      gap: 1.5rem;
+
+      margin-top: 2rem;
+
+    }
+
+    .project-card {
+
+      background: white;
+
+      padding: 1.5rem;
+
+      border-radius: 10px;
+
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+
+      transition: transform 0.3s;
+
+    }
+
+    .project-card:hover {
+
+      transform: translateY(-5px);
+
+    }
+
+    /* Contact */
+
+    .contact-form {
+
+      max-width: 500px;
+
+      margin: 2rem auto;
+
+      background: white;
+
+      padding: 2rem;
+
+      border-radius: 10px;
+
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+
+      text-align: left;
+
+    }
+
+    .contact-form label {
+
+      display: block;
+
+      margin-bottom: 0.5rem;
+
+      font-weight: bold;
+
+    }
+
+    .contact-form input,
+
+    .contact-form textarea {
+
+      width: 100%;
+
+      padding: 0.7rem;
+
+      margin-bottom: 1rem;
+
+      border: 1px solid #ccc;
+
+      border-radius: 5px;
+
+      outline: none;
+
+    }
+
+    .contact-form textarea {
+
+      resize: none;
+
+      height: 120px;
+
+    }
+
+    .contact-form button {
+
+      display: inline-block;
+
+      padding: 0.7rem 1.5rem;
+
+      background: #2575fc;
+
+      color: white;
+
+      border: none;
+
+      border-radius: 5px;
+
+      cursor: pointer;
+
+      transition: 0.3s;
+
+    }
+
+    .contact-form button:hover {
+
+      background: #1250b0;
+
+    }
+
+    /* Footer */
+
+    footer {
+
+      background: #222;
+
+      color: white;
+
+      text-align: center;
+
+      padding: 1rem;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- Navbar -->
+
+  <header>
+
+    <nav class="navbar">
+
+      <h2 class="logo">Niranjan</h2>
+
+      <ul class="nav-links">
+
+        <li><a href="#hero">Home</a></li>
+
+        <li><a href="#about">About</a></li>
+
+        <li><a href="#projects">Projects</a></li>
+
+        <li><a href="#contact">Contact</a></li>
+
+      </ul>
+
+    </nav>
+
+  </header>
+
+  <!-- Hero Section -->
+
+  <section id="hero" class="hero">
+
+    <div class="hero-content">
+
+      <h1>Hi, I'm <span>Niranjan</span></h1>
+
+      <p>BCA Student | Python & C++ Enthusiast | Web Developer</p>
+
+      <a href="#projects" class="btn">View My Work</a>
+
+    </div>
+
+  </section>
+
+  <!-- About Section -->
+
+  <section id="about" class="about">
+
+    <h2>About Me</h2>
+
+    <p>
+
+      I'm Niranjan, a 2nd-year <b>BCA student</b> at <b>Apollo Arts & Science College, Chennai</b>.  
+
+      I enjoy coding and creating modern web applications.
+
+    </p>
+
+    <h3>Skills</h3>
+
+    <ul class="skills">
+
+      <li>Python</li>
+
+      <li>C++</li>
+
+      <li>Web Development</li>
+
+    </ul>
+
+  </section>
+
+  <!-- Projects Section -->
+
+  <section id="projects" class="projects">
+
+    <h2>My Projects</h2>
+
+    <div class="project-grid">
+
+      <div class="project-card">
+
+        <h3>Portfolio Website</h3>
+
+        <p>A personal portfolio built with HTML, CSS, and JavaScript.</p>
+
+      </div>
+
+      <div class="project-card">
+
+        <h3>To-Do App</h3>
+
+        <p>Task manager with add/delete functionality using JavaScript.</p>
+
+      </div>
+
+      <div class="project-card">
+
+        <h3>Python Programs</h3>
+
+        <p>Collection of beginner-to-advanced Python projects.</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Contact Section -->
+
+  <section id="contact" class="contact">
+
+    <h2>Contact Me</h2>
+
+    <form class="contact-form" id="contactForm">
+
+      <label for="name">Name</label>
+
+      <input type="text" id="name" placeholder="Enter your name" required>
+
+      <label for="email">Gmail</label>
+
+      <input type="email" id="email" placeholder="Enter your Gmail" required>
+
+      <label for="message">Message</label>
+
+      <textarea id="message" placeholder="Type your message" required></textarea>
+
+      <button type="submit">Send Message</button>
+
+    </form>
+
+    <p id="formStatus" style="text-align:center; color:green; font-weight:bold;"></p>
+
+  </section>
+
+  <footer>
+
+    <p>© 2025 Niranjan | All Rights Reserved</p>
+
+  </footer>
+
+  <script>
+
+    // Smooth scroll for nav links
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+
+      link.addEventListener('click', function(e) {
+
+        e.preventDefault();
+
+        document.querySelector(this.getAttribute('href'))
+
+          .scrollIntoView({ behavior: 'smooth' });
+
+      });
+
+    });
+
+    // Simple form submit handling
+
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+
+      e.preventDefault();
+
+      document.getElementById("formStatus").textContent = "✅ Thank you! Your message has been received.";
+
+      this.reset();
+
+    });
+
+  </script>
+
+</body>
+
+</html>
